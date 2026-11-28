@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Pagetalk 點讀書** · last updated 17 November 2026
+**Pagetalk 即時離線翻譯 · Instant Translator** (formerly Pagetalk 點讀書) · last updated 17 November 2026
 
 **Developer:** INFINITYPLAY (Infinity Playhouse Limited)
 

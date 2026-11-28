@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Pagetalk 點讀書** (`com.littlekidsschool.tapread`) · last updated 22 November 2026
+**Pagetalk 即時離線翻譯 · Instant Translator** (formerly Pagetalk 點讀書) (`com.littlekidsschool.tapread`) · last updated 28 November 2026
 
-**App:** Pagetalk 點讀書 · **Developer:** INFINITYPLAY (Infinity Playhouse Limited)
+**App:** Pagetalk 即時離線翻譯 · Instant Translator (formerly Pagetalk 點讀書) · **Developer:** INFINITYPLAY (Infinity Playhouse Limited)
 
 ## The short version
 
@@ -56,6 +56,9 @@ Apple's service, not ours.
   nothing is saved unless you tap "Save as book", and nothing is uploaded.
   Photos you pick from your library are copied into the app; the app asks for
   no permission to read your whole library.
+  When you tap Save in Photo Translate, the translated photo is added to your
+  Photos library. The app asks only for permission to add photos, never to
+  read your library.
 - **Siri, Shortcuts and the Action button** can open Camera, Listen or Talk.
   They only open the app; no data is passed to them.
 

@@ -1,6 +1,6 @@
 # Support
 
-**Pagetalk 點讀書**
+**Pagetalk 即時離線翻譯 · Instant Translator** (formerly Pagetalk 點讀書)
 
 Something wrong, or something missing? Open an issue:
 <https://github.com/furmilyhk/tapread-site/issues>
